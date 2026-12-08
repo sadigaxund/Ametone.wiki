@@ -12,4 +12,4 @@ The library, playlists, stats and Trash stay on the phone. When the server later
 moves over to it by itself ([Android App With a Server](Android-App-With-a-Server)).
 
 ---
-_This page is copied from [docs/guide/android-with-processing-server.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/android-with-processing-server.md) at each release._
+_This page is copied from [docs/guide/android-with-processing-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.0/docs/guide/android-with-processing-server.md) at each release._

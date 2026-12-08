@@ -32,4 +32,4 @@ tags, or PyPI), and Settings › Plugins shows the new version with What's New a
 To write your own: [Writing a Plugin](Writing-a-Plugin).
 
 ---
-_This page is copied from [docs/guide/plugins.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/plugins.md) at each release._
+_This page is copied from [docs/guide/plugins.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.0/docs/guide/plugins.md) at each release._

@@ -29,8 +29,9 @@ wiki at each release.
 
 - **Library**: your music folder. Its hidden `.ametone/` folder keeps each track's details, playlists, accounts,
   stats and share links. Back it up.
-- **Cache**: working files and the database index. Disposable: rebuilt when lost.
+- **Cache**: working files, the database index, settings and plugins. Mostly rebuilt when lost; keep it as a volume
+  ([Server](Server), Two Folders).
 - **This Device**: copies a browser or app keeps for offline listening.
 
 ---
-_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/README.md) at each release._
+_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.0/docs/guide/README.md) at each release._

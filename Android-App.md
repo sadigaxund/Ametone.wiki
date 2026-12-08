@@ -22,4 +22,4 @@ Effects, links and search need a server: [Android App With a Server](Android-App
 library just for imports: [Android App With a Processing Server](Android-App-With-a-Processing-Server).
 
 ---
-_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/android.md) at each release._
+_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.0/docs/guide/android.md) at each release._
