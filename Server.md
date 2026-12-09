@@ -117,4 +117,4 @@ Serve Ametone over HTTPS (`tailscale serve`, a reverse proxy with a certificate,
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.0/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.1/docs/guide/server.md) at each release._

@@ -34,4 +34,4 @@ The app keeps its settings, cache and offline copies in `~/.config/ametone-deskt
 The library itself is the folder you chose: back it up like a server's ([Backup and Restore](Backup-and-Restore)).
 
 ---
-_This page is copied from [docs/guide/desktop.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.0/docs/guide/desktop.md) at each release._
+_This page is copied from [docs/guide/desktop.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.1/docs/guide/desktop.md) at each release._

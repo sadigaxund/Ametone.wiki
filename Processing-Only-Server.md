@@ -29,4 +29,4 @@ Continue without accounts for one that stays at home. Source plugins: [Plugins](
 Use it from a browser at its address, or from the Android app: [Android App With a Processing Server](Android-App-With-a-Processing-Server).
 
 ---
-_This page is copied from [docs/guide/processing-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.0/docs/guide/processing-server.md) at each release._
+_This page is copied from [docs/guide/processing-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.1/docs/guide/processing-server.md) at each release._
