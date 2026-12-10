@@ -33,4 +33,4 @@ The desktop app: `AMETONE_PYTHON` runs its server with another Python (from a ch
 `~/.config/ametone-desktop` ([Desktop App](Desktop-App)).
 
 ---
-_This page is copied from [docs/guide/configuration.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.2/docs/guide/configuration.md) at each release._
+_This page is copied from [docs/guide/configuration.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.3/docs/guide/configuration.md) at each release._

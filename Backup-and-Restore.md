@@ -35,4 +35,4 @@ owner or restore it again; it is read on the next request.
 - **Apps with a server:** everything lives on the server; offline copies come back by themselves.
 
 ---
-_This page is copied from [docs/guide/backup-and-restore.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.2/docs/guide/backup-and-restore.md) at each release._
+_This page is copied from [docs/guide/backup-and-restore.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.3/docs/guide/backup-and-restore.md) at each release._

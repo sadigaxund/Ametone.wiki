@@ -9,6 +9,7 @@
 - [Android App With a Server](Android-App-With-a-Server)
 - [Android App With a Processing Server](Android-App-With-a-Processing-Server)
 - [Web Client](Web-Client)
+- [HTTPS](HTTPS)
 - [Reaching the Server From Outside](Reaching-the-Server-From-Outside)
 - [Set Up From Files](Set-Up-From-Files)
 - [Configuration](Configuration)

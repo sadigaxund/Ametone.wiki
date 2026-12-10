@@ -19,6 +19,7 @@ wiki at each release.
 
 ## Everything Else
 
+- [HTTPS](HTTPS): when you need it, and three ways to get it (Cloudflare, Tailscale, your own domain).
 - [Reaching the Server From Outside](Reaching-the-Server-From-Outside): a Cloudflare Tunnel, sign-in, share links and caching.
 - [Set Up From Files](Set-Up-From-Files): the admin account and extra headers from files, no setup card.
 - [Configuration](Configuration): every setting and environment variable.
@@ -34,4 +35,4 @@ wiki at each release.
 - **This Device**: copies a browser or app keeps for offline listening.
 
 ---
-_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.2/docs/guide/README.md) at each release._
+_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.3/docs/guide/README.md) at each release._
