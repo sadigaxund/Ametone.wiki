@@ -45,6 +45,11 @@ class Source:
     def search(self, query, limit) -> list:
         """[{id, url, title, author, duration, thumbnail}]: enables the Search box for this source."""
 
+    def items(self, url) -> list | None:
+        """The tracks of a link to several (an album, a playlist, a show), in the shape of search results: Import
+        lists them to pick from, like a search. None: not one of your links, or it names one track (it then opens as
+        one). ValueError: yours, but you refuse it; another plugin for the same site is asked next."""
+
     def cover(self, url) -> bytes | None:
         """The item's picture (any image format), used when a track is saved without a cover of its own."""
 
@@ -74,4 +79,4 @@ Keep your plugin's licence and the rights to what it fetches in order: a plugin 
 The Internet Archive plugin, for example, offers only items with a Creative Commons licence or a public-domain mark.
 
 ---
-_This page is copied from [docs/guide/writing-a-plugin.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.4/docs/guide/writing-a-plugin.md) at each release._
+_This page is copied from [docs/guide/writing-a-plugin.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.5/docs/guide/writing-a-plugin.md) at each release._

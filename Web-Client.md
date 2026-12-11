@@ -16,4 +16,4 @@ The server must be on HTTPS (a page on HTTPS cannot reach a plain http address):
 pass Access's login page), so let Ametone through it as described there.
 
 ---
-_This page is copied from [docs/guide/web-client.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.4/docs/guide/web-client.md) at each release._
+_This page is copied from [docs/guide/web-client.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.5/docs/guide/web-client.md) at each release._

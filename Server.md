@@ -64,8 +64,12 @@ The container never runs as root: `PUID` and `PGID` must be the owner of the mus
 - **`cap_add`**: gives back only what the start needs while it is still root: `CHOWN` and `FOWNER` to hand the
   folders over, `SETUID` and `SETGID` to switch to your user, `DAC_OVERRIDE` to check folders it does not own yet.
   The server itself, after the switch, has none of them.
+- **`logging`**: Docker keeps a container's output in a file that otherwise grows forever. `max-size: "10m"` and
+  `max-file: "3"` keep at most three files of 10 MB and drop the oldest. The server also no longer writes a line for
+  every request; set `LOG_LEVEL: "DEBUG"` to get them back (see [Configuration](Configuration)).
 
-All of them can be left out and Ametone still runs; they limit the damage if something ever goes wrong.
+All of them can be left out and Ametone still runs; they limit the damage if something ever goes wrong, or (`logging`)
+keep the disk from filling up.
 
 ### Two Folders
 
@@ -100,6 +104,8 @@ The admin adds people in Settings › Users:
 - **Editor**: imports, edits and deletes tracks.
 - **Listener**: plays, with their own playlists, Favorites, stats and share links.
 
+Only an admin changes the server itself: for the others, Server Storage, Sharing and Plugins in Settings are read-only.
+
 The music is shared by everyone; playlists, Favorites, plays and share links are each account's own. Deleted tracks
 wait 30 days in the Trash. A phone or another computer signs in with a password, or with a code from
 Settings › Account › Connect a Device.
@@ -120,4 +126,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.4/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.5/docs/guide/server.md) at each release._

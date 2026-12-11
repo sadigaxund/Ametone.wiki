@@ -13,11 +13,12 @@ it in the sidebar.
 the server from their menu (**Upload and Add to…**, **Upload and Share**).
 
 **Offline:** Settings › Storage & Offline chooses what the phone keeps (Favorites, playlists, the most played). While
-the server is away the app plays what it keeps and sends your changes later.
+the server is away the app plays what it keeps and sends your changes later. The app does not wait for the server when it opens: it shows
+your library as last seen at once and checks the server behind it.
 
 **Playback** carries over: start on the computer, pause from the phone (one account's devices only).
 
 The server needs HTTPS to be reached from outside your home: [Reaching the Server From Outside](Reaching-the-Server-From-Outside).
 
 ---
-_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.4/docs/guide/android-with-server.md) at each release._
+_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.5/docs/guide/android-with-server.md) at each release._
