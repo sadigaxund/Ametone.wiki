@@ -8,13 +8,13 @@ wiki at each release.
 | Setup | What you get | Page |
 |---|---|---|
 | A server | One server owns the library and serves the app to every browser, phone and computer. | [Server](Server) |
-| A server without a library | Imports with effects and plugins, rendered on the server; the files go back to the device. | [Processing-Only Server](Processing-Only-Server) |
+| A server without a library | Imports with effects and plugins, rendered on the server; the files go back to the device. | [Plugin-Only Server](Plugin-Only-Server) |
 | A server for apps only | No web page at the server's address; the apps and share links still work. | [API Only](API-Only) |
 | The desktop app on its own | A library in a folder on one computer; the app runs its own private server. | [Desktop App](Desktop-App) |
 | The desktop app with a server | Your server's library on the computer, with copies kept for offline listening. | [Desktop App With a Server](Desktop-App-With-a-Server) |
 | The Android app on its own | The music in one folder on the phone: play, tag and import, no server. | [Android App](Android-App) |
 | The Android app with a server | Your server's library on the phone, beside the phone's own Music Folder. | [Android App With a Server](Android-App-With-a-Server) |
-| The Android app with a processing server | The phone's library, with the server's effects and plugins for imports. | [Android App With a Processing Server](Android-App-With-a-Processing-Server) |
+| The Android app with a plugin-only server | The phone's library, with the server's effects and plugins for imports. | [Android App With a Plugin-Only Server](Android-App-With-a-Plugin-Only-Server) |
 | The web app on another host | The full app on a static site, asking for your server's address. | [Web Client](Web-Client) |
 
 ## Everything Else
@@ -35,4 +35,4 @@ wiki at each release.
 - **This Device**: copies a browser or app keeps for offline listening.
 
 ---
-_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.3/docs/guide/README.md) at each release._
+_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.4/docs/guide/README.md) at each release._

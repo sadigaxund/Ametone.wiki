@@ -1,13 +1,13 @@
 **[Home](Home)**
 
 - [Server](Server)
-- [Processing-Only Server](Processing-Only-Server)
+- [Plugin-Only Server](Plugin-Only-Server)
 - [API Only](API-Only)
 - [Desktop App](Desktop-App)
 - [Desktop App With a Server](Desktop-App-With-a-Server)
 - [Android App](Android-App)
 - [Android App With a Server](Android-App-With-a-Server)
-- [Android App With a Processing Server](Android-App-With-a-Processing-Server)
+- [Android App With a Plugin-Only Server](Android-App-With-a-Plugin-Only-Server)
 - [Web Client](Web-Client)
 - [HTTPS](HTTPS)
 - [Reaching the Server From Outside](Reaching-the-Server-From-Outside)

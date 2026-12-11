@@ -18,6 +18,9 @@ services:
       - no-new-privileges:true
     cap_drop: [ALL]
     cap_add: [CHOWN, SETUID, SETGID, DAC_OVERRIDE, FOWNER]
+    logging:              # the container's log keeps at most 3 files of 10 MB
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
     ports:
       - "8000:8000"
     volumes:
@@ -117,4 +120,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.3/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.4/docs/guide/server.md) at each release._

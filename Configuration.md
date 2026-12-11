@@ -5,7 +5,7 @@ shows on the page read-only.
 
 | Flag | Environment | Default | Effect |
 |---|---|---|---|
-| `--save-dir` | `SAVE_DIRECTORY` | none | The music library. Without it the server keeps no library ([Processing-Only Server](Processing-Only-Server)). |
+| `--save-dir` | `SAVE_DIRECTORY` | none | The music library. Without it the server keeps no library ([Plugin-Only Server](Plugin-Only-Server)). |
 | `--cache-dir` | `CACHE_DIRECTORY` | `~/.cache/ametone` | Working files and the index. `/cache` in Docker. |
 | | `HOT_CACHE_GB` | `2` | Cache space for favourite and recent tracks, so the music disk can sleep (only when the cache is on another drive). |
 | | `PREVIEW_CACHE_GB` | `2` | Space for rendered effect previews. |
@@ -25,7 +25,10 @@ shows on the page read-only.
 | | `SERVE_UI` | `1` | `0`: no web page at the server's address ([API Only](API-Only)). |
 | | `AMETONE_API_DOCS` | `0` | `1` turns on the API pages (`/docs`, `/redoc`, `/openapi.json`). |
 | | `PUID`, `PGID` | `568` | Docker: the user and group that own written files (never `0`). |
-| | `LOG_LEVEL` | `INFO` | Log detail. |
+| | `LOG_LEVEL` | `INFO` | Log detail. `DEBUG` also logs one line per request (off otherwise, they are most of a log). |
+| | `AMETONE_LOG_FILE` | none | Also log to this file, rotated at `AMETONE_LOG_MAX_MB` (the desktop app sets it to its `backend.log`). |
+| | `AMETONE_LOG_MAX_MB` | `10` | Size at which the log file rotates. |
+| | `AMETONE_LOG_KEEP` | `3` | How many old log files are kept (`.1`, `.2`, ...). |
 | `--port`, `--host` | | `8000` | Where the server listens (Python; the Docker image listens on 8000). |
 | `--demo` | | | A made-up library with a year of listening, kept in the cache folder; `--demo-reset` starts it over. |
 
@@ -33,4 +36,4 @@ The desktop app: `AMETONE_PYTHON` runs its server with another Python (from a ch
 `~/.config/ametone-desktop` ([Desktop App](Desktop-App)).
 
 ---
-_This page is copied from [docs/guide/configuration.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.3/docs/guide/configuration.md) at each release._
+_This page is copied from [docs/guide/configuration.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.4/docs/guide/configuration.md) at each release._
