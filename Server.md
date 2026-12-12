@@ -86,6 +86,9 @@ hot copies without waking it.
 update), and the apps then see a new server. Ametone notices the shared disk and makes no hot copies;
 `LIBRARY_WRITE_DELAY: "0"` writes edits at once, since there is no disk to let sleep.
 
+The end of Settings shows both versions, "Client 2026.12.6 · Server 2026.12.5": the app or page you are using, and the
+server. They may differ: an app keeps working with an older or newer server.
+
 ## First Start
 
 Open `http://<server>:8000` in a browser on your home network. A fresh server shows only a setup card:
@@ -129,4 +132,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.6/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.7/docs/guide/server.md) at each release._

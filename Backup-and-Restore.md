@@ -48,4 +48,4 @@ are in it), and start the server. The plays counted on each track stay.
 - **Apps with a server:** everything lives on the server; offline copies come back by themselves.
 
 ---
-_This page is copied from [docs/guide/backup-and-restore.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.6/docs/guide/backup-and-restore.md) at each release._
+_This page is copied from [docs/guide/backup-and-restore.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.7/docs/guide/backup-and-restore.md) at each release._
