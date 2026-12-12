@@ -69,4 +69,4 @@ had the address of keeps playing from the cache). To end that too, purge the cac
 (Caching › Configuration › Custom Purge, prefix `your.domain/share/<name>/`).
 
 ---
-_This page is copied from [docs/guide/cloudflare.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.7/docs/guide/cloudflare.md) at each release._
+_This page is copied from [docs/guide/cloudflare.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.8/docs/guide/cloudflare.md) at each release._

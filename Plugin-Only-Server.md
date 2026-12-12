@@ -24,9 +24,13 @@ services:
 ```
 
 The first start is as for any server ([Server](Server), First Start): an admin account with the setup code, or
-Continue without accounts for one that stays at home. Source plugins: [Plugins](Plugins).
+Continue without accounts for one that stays at home. Source plugins: Settings › Plugins ([Plugins](Plugins)).
+
+To let other people use it, add them in Settings › Users as **Editor** (a Listener may not import). Each finished file
+goes to the person who made it, and only admins change plugins and users. For access from outside your home, use HTTPS:
+[Cloudflare](Reaching-the-Server-From-Outside) or [HTTPS](HTTPS).
 
 Use it from a browser at its address, or from the Android app: [Android App With a Plugin-Only Server](Android-App-With-a-Plugin-Only-Server).
 
 ---
-_This page is copied from [docs/guide/plugin-only-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.7/docs/guide/plugin-only-server.md) at each release._
+_This page is copied from [docs/guide/plugin-only-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.8/docs/guide/plugin-only-server.md) at each release._
