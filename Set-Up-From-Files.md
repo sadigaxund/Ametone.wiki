@@ -59,4 +59,4 @@ The headers file, for a server with `REMOTE_URLS: https://music.example`:
 Every other setting is an environment variable too: [Configuration](Configuration).
 
 ---
-_This page is copied from [docs/guide/setup-from-files.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.5/docs/guide/setup-from-files.md) at each release._
+_This page is copied from [docs/guide/setup-from-files.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.6/docs/guide/setup-from-files.md) at each release._

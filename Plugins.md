@@ -23,7 +23,8 @@ archive.org, searched and imported with its details and cover. Remove it in Sett
 
 Settings › Plugins › **Add Plugin** takes a package name (from PyPI), a Git address or a zip link. It is installed
 into the cache folder. A server's first plugin loads at once; later changes (another plugin, an update, a removal) take
-effect at the next start: **Restart Now** in Settings › Plugins.
+effect at the next start: **Restart Now** in Settings › Plugins. Music that is
+playing goes on.
 
 Or list them in the server's environment, separated by spaces (not commas), installed at every start when missing:
 
@@ -44,4 +45,4 @@ tags, or PyPI), and Settings › Plugins shows the new version with What's New a
 To write your own: [Writing a Plugin](Writing-a-Plugin).
 
 ---
-_This page is copied from [docs/guide/plugins.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.5/docs/guide/plugins.md) at each release._
+_This page is copied from [docs/guide/plugins.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.6/docs/guide/plugins.md) at each release._

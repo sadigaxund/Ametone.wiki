@@ -17,4 +17,4 @@ fills in the header names). They can also come from a file: [Set Up From Files](
 plays what it keeps, and sends Favorites, plays and tag edits when the server answers again.
 
 ---
-_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.5/docs/guide/desktop-with-server.md) at each release._
+_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.6/docs/guide/desktop-with-server.md) at each release._
