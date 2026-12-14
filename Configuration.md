@@ -11,7 +11,7 @@ shows on the page read-only.
 | | `PREVIEW_CACHE_GB` | `2` | Space for rendered effect previews. |
 | | `LIBRARY_WRITE_DELAY` | `15` | Minutes small edits (titles, plays, playlists) wait on the cache disk before they reach the music disk together; sooner when it is awake anyway. `0` writes each at once. |
 | | `LIBRARY_WRITE_BATCH` | `50` | Write the waiting edits once this many have collected. |
-| | `REMOTE_URLS` | none | Use another Ametone server's library: its addresses, tried in order, comma-separated. |
+| | `REMOTE_URLS` | none | Use another Ametone server's library: its addresses, tried in order, comma-separated. This server is then a client: it serves its own web page only, and apps and other servers connect to the library's server instead. |
 | | `REMOTE_ACCESS_ID`, `REMOTE_ACCESS_SECRET` | none | A Cloudflare Access service token for those addresses. |
 | | `AMETONE_REMOTE_HEADERS_FILE` | none | Extra headers per address from a file ([Set Up From Files](Set-Up-From-Files)). |
 | | `AMETONE_PLUGINS` | none | Source plugins to have, separated by spaces (not commas): package names or Git and zip links ([Plugins](Plugins)). |
@@ -36,4 +36,4 @@ The desktop app: `AMETONE_PYTHON` runs its server with another Python (from a ch
 `~/.config/ametone-desktop` ([Desktop App](Desktop-App)).
 
 ---
-_This page is copied from [docs/guide/configuration.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.8/docs/guide/configuration.md) at each release._
+_This page is copied from [docs/guide/configuration.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/configuration.md) at each release._

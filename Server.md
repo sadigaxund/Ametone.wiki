@@ -110,11 +110,28 @@ The admin adds people in Settings › Users:
 Settings › Account lists your signed-in devices, one entry each: signing in again on a device replaces its entry. A
 browser counts as a new device after its site data is cleared, and in a private window.
 
-Only an admin changes the server itself: for the others, Server Storage, Sharing and Plugins in Settings are read-only.
+Only an admin changes the server itself: Server Storage, Sharing, Plugins and the Tag Separator in Settings are there
+for admins only. A listener has no Import, Trash or Unresolved either.
 
 The music is shared by everyone; playlists, Favorites, plays and share links are each account's own. Deleted tracks
 wait 30 days in the Trash. A phone or another computer signs in with a password, or with a code from
 Settings › Account › Connect a Device.
+
+## Changing the Music Folder Yourself
+
+You can move, rename, edit or delete the music files with other programs while Ametone runs:
+
+- A **moved or renamed** file stays the same track, with its playlists, Favorites and plays.
+- **Details changed by another program** (Picard, Kid3 and the like) show up in Ametone by themselves.
+- A **deleted** file leaves its track in place with a warning icon, so nothing is lost if the file comes back. Its menu
+  has Look Again and Remove. The filter and Stats list all of them.
+- **New files** come in with Look for New Files (Settings › Server Storage).
+
+Edits made from another computer over a network share are noticed when a track is played, when the server starts, or
+with Look for New Files.
+
+When the whole folder cannot be read, for example a drive that is not connected, Ametone says so and changes nothing
+until it is back. To start over on purpose with an empty folder at the same place, also empty the cache folder.
 
 ## Links and Search
 
@@ -132,4 +149,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.8/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/server.md) at each release._

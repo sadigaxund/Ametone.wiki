@@ -9,11 +9,16 @@ it in the sidebar.
 3. Add more addresses in Settings › Library › Server Addresses (home first, internet second); the app uses the first
    that answers. Behind Cloudflare Access, give an address its **Extra Headers**.
 
+To use another server, press **Change Server** in Settings › Library. The app stays on the one it has until the new one
+worked. Offline copies from the old server are removed from the phone, and the app says so first. Changes still waiting
+for the old server are kept for it and sent when you go back to it. Another address of the same server changes nothing
+on the phone: it joins the list of addresses.
+
 **Import** runs on the server, with effects and source plugins. Tracks in the phone's Music Folder can be uploaded to
 the server from their menu (**Upload and Add to…**, **Upload and Share**).
 
 **Offline:** Settings › Storage & Offline chooses what the phone keeps (Favorites, playlists, the most played). While
-the server is away the app plays what it keeps and sends your changes later. The app does not wait for the server when it opens: it shows
+the server is away the app plays what it keeps and sends your changes (Favorites, plays, edited details, playlists) by itself later, also when you close the app in between. When the same detail of a track was changed in two places, the last edit wins. The app does not wait for the server when it opens: it shows
 your library as last seen at once and checks the server behind it.
 
 **Playback** carries over: start on the computer, pause from the phone (one account's devices only).
@@ -21,4 +26,4 @@ your library as last seen at once and checks the server behind it.
 The server needs HTTPS to be reached from outside your home: [Reaching the Server From Outside](Reaching-the-Server-From-Outside).
 
 ---
-_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.8/docs/guide/android-with-server.md) at each release._
+_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/android-with-server.md) at each release._

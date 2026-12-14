@@ -4,17 +4,25 @@ The desktop app shows your server's library. Imports and effects run on the comp
 to the server; offline copies are kept on the computer, so the library plays without the server too.
 
 1. Install the app ([Desktop App](Desktop-App)).
-2. At the first start choose **Ametone Server** (later: Settings › Library › Location).
-3. Add the server's address under Settings › Library › Servers. Add more than one (home address first, internet
-   address second): the app uses the first that answers, and moves back home when it can.
-4. When the server has sign-in on, **Sign In to the Server** appears in Settings › Library. Sign in once; the computer
-   keeps the session.
+2. At the first start choose **Ametone Server** (later: Settings › Library › Connect to Server, or Location when the app
+   uses a folder).
+3. Type the server's address. Behind a login proxy (Cloudflare Access), open **Extra Headers** and add what it asks for:
+   the Cloudflare Access preset fills in the header names.
+4. When the server has accounts, sign in with your name and password, or with a code from a device that is signed in
+   (Settings › Account › Connect a Device there). The computer stays signed in.
 
-Behind a login proxy (Cloudflare Access), open the address and add its **Extra Headers** (the Cloudflare Access preset
-fills in the header names). They can also come from a file: [Set Up From Files](Set-Up-From-Files).
+The Library opens. When something is wrong, the dialog says what, and nothing is changed before it worked. When the
+server signs the computer out, because the password changed or the device was removed, the app asks again by itself.
+
+**More addresses:** add the same server's other addresses under Settings › Library › Servers (home address first,
+internet address second). The app uses the first that answers and moves back home when it can. To use a different
+server, remove the addresses, then connect to the new one.
+
+What you can do is what your account may do on that server. Extra headers can also come from a file:
+[Set Up From Files](Set-Up-From-Files).
 
 **Offline:** Settings › Storage & Offline chooses what this computer keeps. While the server is away the app says so,
 plays what it keeps, and sends Favorites, plays and tag edits when the server answers again.
 
 ---
-_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.8/docs/guide/desktop-with-server.md) at each release._
+_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/desktop-with-server.md) at each release._

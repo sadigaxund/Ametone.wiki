@@ -19,4 +19,4 @@ Writing your own client: `AMETONE_API_DOCS=1` turns on the API pages (`/docs`, `
 carries `api` (raised only by a change that breaks older clients) and `features`; a client should check both.
 
 ---
-_This page is copied from [docs/guide/api-only.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.8/docs/guide/api-only.md) at each release._
+_This page is copied from [docs/guide/api-only.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/api-only.md) at each release._

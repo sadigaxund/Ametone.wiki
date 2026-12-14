@@ -25,6 +25,9 @@ If `.ametone/auth.json` comes back damaged or unreadable (another owner, a parti
 lets nobody in, rather than opening the server to anyone: it says so in the log and on the sign-in page. Fix the file's
 owner or restore it again; it is read on the next request.
 
+A restored library may miss some music files: their tracks stay, marked "File not found", and come back by themselves
+when the files do.
+
 ## When a File Cannot Be Read
 
 Any other file in `.ametone/` that the server cannot read (the wrong owner, a cut-off copy) is never written over. It is
@@ -48,4 +51,4 @@ are in it), and start the server. The plays counted on each track stay.
 - **Apps with a server:** everything lives on the server; offline copies come back by themselves.
 
 ---
-_This page is copied from [docs/guide/backup-and-restore.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.8/docs/guide/backup-and-restore.md) at each release._
+_This page is copied from [docs/guide/backup-and-restore.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/backup-and-restore.md) at each release._
