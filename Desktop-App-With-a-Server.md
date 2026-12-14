@@ -25,4 +25,4 @@ What you can do is what your account may do on that server. Extra headers can al
 plays what it keeps, and sends Favorites, plays and tag edits when the server answers again.
 
 ---
-_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/desktop-with-server.md) at each release._
+_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/desktop-with-server.md) at each release._

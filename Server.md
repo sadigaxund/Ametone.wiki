@@ -6,7 +6,11 @@ library, and the desktop and Android apps connect to it.
 ## Install
 
 **Docker Compose.** Save this as `docker-compose.yml` (it is also attached to every release), set the two host paths
-and your user and group ids (`id -u`, `id -g`), then run `docker compose up -d`.
+and your user and group ids (`id -u`, `id -g`), then start it in the same folder:
+
+```sh
+docker compose up -d
+```
 
 ```yaml
 services:
@@ -93,7 +97,12 @@ server. They may differ: an app keeps working with an older or newer server.
 
 Open `http://<server>:8000` in a browser on your home network. A fresh server shows only a setup card:
 
-1. Find the setup code in the server's log (`docker logs ametone`, or the terminal). It is new at every start.
+1. Find the setup code in the server's log (or the terminal running it). It is new at every start:
+
+   ```sh
+   docker logs ametone
+   ```
+
 2. Create the admin account with it. Sign-in is now on.
 
 **Continue without accounts** (with the same code) runs the server with no sign-in instead. It then answers only on
@@ -149,4 +158,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/server.md) at each release._

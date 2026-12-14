@@ -12,8 +12,15 @@
 
 Small edits (titles, plays, playlist changes) wait on the cache disk for up to 15 minutes before reaching the music
 folder (`LIBRARY_WRITE_DELAY`), so the music disk can sleep. Stopping the server writes them all, so for a complete copy
-stop it first (`docker stop ametone`), copy, and start it again. A snapshot of a running server is fine too: at worst it
-misses the last minutes of edits.
+stop it first, copy, and start it again:
+
+```sh
+docker stop ametone
+# copy the music folder, and from the cache folder settings.json, server_id and plugins/
+docker start ametone
+```
+
+A snapshot of a running server is fine too: at worst it misses the last minutes of edits.
 
 ## Restore
 
@@ -51,4 +58,4 @@ are in it), and start the server. The plays counted on each track stay.
 - **Apps with a server:** everything lives on the server; offline copies come back by themselves.
 
 ---
-_This page is copied from [docs/guide/backup-and-restore.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/backup-and-restore.md) at each release._
+_This page is copied from [docs/guide/backup-and-restore.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/backup-and-restore.md) at each release._

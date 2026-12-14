@@ -74,4 +74,4 @@ home network.
   proxy.
 
 ---
-_This page is copied from [docs/guide/https.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.9/docs/guide/https.md) at each release._
+_This page is copied from [docs/guide/https.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/https.md) at each release._
