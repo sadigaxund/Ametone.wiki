@@ -4,7 +4,7 @@ Ametone imports audio files by itself and fetches nothing from the internet. Lin
 small Python packages the server installs. Each appears in Import as a source, with its own search where it has one.
 
 A tap on a search result opens it in Import's editor. To bring in several at once, long-press a result (right-click on a
-computer) and choose **Select**, tick the others, then open **Actions** and choose **Add as They Are**, **Review One by One** or **Review Later**
+computer) and choose **Select**, tick the others, then open **Actions** and choose **Add**, **Review** or **Review Later**
 (they wait in Unresolved). A result already in the library is left as it is. A pasted link to an album, a playlist or a
 concert lists its tracks the same way, when its plugin can (both plugins below do).
 
@@ -45,4 +45,4 @@ tags, or PyPI), and Settings › Plugins shows the new version with What's New a
 To write your own: [Writing a Plugin](Writing-a-Plugin).
 
 ---
-_This page is copied from [docs/guide/plugins.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/plugins.md) at each release._
+_This page is copied from [docs/guide/plugins.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.10/docs/guide/plugins.md) at each release._

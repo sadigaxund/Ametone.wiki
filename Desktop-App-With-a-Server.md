@@ -22,7 +22,14 @@ What you can do is what your account may do on that server. Extra headers can al
 [Set Up From Files](Set-Up-From-Files).
 
 **Offline:** Settings › Storage & Offline chooses what this computer keeps. While the server is away the app says so,
-plays what it keeps, and sends Favorites, plays and tag edits when the server answers again.
+plays what it keeps, and sends Favorites, plays and tag edits when the server answers again. Every player button works on this computer alone
+meanwhile, and Play goes on from the position on screen. If two devices played meanwhile, the one where you pressed
+Play last goes on when the server is back.
+
+**Several people on one account:** turn on Settings › Playback › **Play Separately** on a device that should have its
+own player, for example a TV at home or a car. It then plays its own music, and neither stops nor is stopped by your
+other devices. Playlists and Favorites stay shared, and its listening still counts in your stats. To move music to it
+from another device, turn the switch off.
 
 ---
-_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/desktop-with-server.md) at each release._
+_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.10/docs/guide/desktop-with-server.md) at each release._

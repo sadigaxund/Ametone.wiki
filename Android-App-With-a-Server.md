@@ -21,9 +21,16 @@ the server from their menu (**Upload and Add to…**, **Upload and Share**).
 the server is away the app plays what it keeps and sends your changes (Favorites, plays, edited details, playlists) by itself later, also when you close the app in between. When the same detail of a track was changed in two places, the last edit wins. The app does not wait for the server when it opens: it shows
 your library as last seen at once and checks the server behind it.
 
-**Playback** carries over: start on the computer, pause from the phone (one account's devices only).
+**Playback** carries over: start on the computer, pause from the phone (one account's devices only). While the server is away every
+player button works on the phone alone, and Play goes on from the position on screen. If two devices played meanwhile,
+the one where you pressed Play last goes on when the server is back.
+
+**Several people on one account:** turn on Settings › Playback › **Play Separately** on a device that should have its
+own player, for example a TV at home or a car. It then plays its own music, and neither stops nor is stopped by your
+other devices. Playlists and Favorites stay shared, and its listening still counts in your stats. To move music to it
+from another device, turn the switch off.
 
 The server needs HTTPS to be reached from outside your home: [Reaching the Server From Outside](Reaching-the-Server-From-Outside).
 
 ---
-_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/android-with-server.md) at each release._
+_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.10/docs/guide/android-with-server.md) at each release._

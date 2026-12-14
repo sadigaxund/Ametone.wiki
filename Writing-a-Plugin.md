@@ -79,4 +79,4 @@ Keep your plugin's licence and the rights to what it fetches in order: a plugin 
 The Internet Archive plugin, for example, offers only items with a Creative Commons licence or a public-domain mark.
 
 ---
-_This page is copied from [docs/guide/writing-a-plugin.md](https://github.com/sadigaxund/Ametone/blob/feat/react-port/docs/guide/writing-a-plugin.md) at each release._
+_This page is copied from [docs/guide/writing-a-plugin.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.10/docs/guide/writing-a-plugin.md) at each release._
