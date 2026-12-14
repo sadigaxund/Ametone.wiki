@@ -45,7 +45,7 @@ inputs.ametone.url = "github:sadigaxund/Ametone/latest";
 inputs.ametone.packages.${pkgs.stdenv.hostPlatform.system}.default
 ```
 
-A tag in place of `latest` (`github:sadigaxund/Ametone/v2026.12.10`) stays on that release.
+A tag in place of `latest` (`github:sadigaxund/Ametone/v2026.12.11`) stays on that release.
 
 **Tarball** (`ametone-desktop-<version>-linux-x64.tar.gz`). The app without Python, ffmpeg or Deno, for packaging it
 your own way. It runs when `python3` has the server's packages and `ffmpeg` is on the path:
@@ -75,4 +75,4 @@ share a folder run one at a time: starting a second brings the first forward. `d
 The library itself is the folder you chose: back it up like a server's ([Backup and Restore](Backup-and-Restore)).
 
 ---
-_This page is copied from [docs/guide/desktop.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.10/docs/guide/desktop.md) at each release._
+_This page is copied from [docs/guide/desktop.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.11/docs/guide/desktop.md) at each release._

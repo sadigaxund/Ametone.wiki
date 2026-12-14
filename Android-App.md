@@ -20,7 +20,8 @@ original once its copy is in. Import's player pauses when you leave the app.
 
 **Unresolved** holds tracks you set aside: with **Review Later** at an import, or with **Move to Unresolved** in a
 track's menu. They play from there, but are not in the rest of the library. **Review** opens one in the editor,
-**Resolve** puts it into the library as it is, and **Resolve All** does that with all of them.
+**Resolve** puts it into the library as it is, and **Resolve All** does that with all of them. Until then
+it has no Favorite, Share or Add To.
 
 **Other audio files:** tap one in a file manager or a chat and choose Ametone. It plays at once and is not added to
 anything. The Import button beside the title opens it in Import.
@@ -34,4 +35,4 @@ Effects, links and search need a server: [Android App With a Server](Android-App
 library just for imports: [Android App With a Plugin-Only Server](Android-App-With-a-Plugin-Only-Server).
 
 ---
-_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.10/docs/guide/android.md) at each release._
+_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.11/docs/guide/android.md) at each release._
