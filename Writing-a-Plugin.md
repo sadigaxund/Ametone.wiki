@@ -36,10 +36,14 @@ class Source:
         ("ex-1234")."""
 
     def info(self, url) -> dict:
-        """title, author, duration (seconds), thumbnail (URL), upload_date (YYYYMMDD), view_count, artist_ref."""
+        """title, author, duration (seconds), thumbnail (URL), upload_date (YYYYMMDD), view_count, artist_ref.
+        Optional: artists (a list, each name whole: Ametone never splits author at commas), album, track (its
+        number on the album)."""
 
     def fetch(self, url, dest_dir, item_id, progress) -> str:
-        """Download the best audio to dest_dir/<item_id>.<ext>, calling progress(0-100); return the path."""
+        """Download the best audio to dest_dir/<item_id>.<ext>, calling progress(0-100); return the path. An error
+        with an attribute `not_found = True` says no source has this item: an import of several does not try it
+        again."""
 
     # Optional:
     def search(self, query, limit) -> list:
@@ -52,6 +56,11 @@ class Source:
         `missing = True` on the error, Import says that the list is private or does not exist. A list you can give
         only in part: a subclass of list with an attribute `total`, and Import says how many there are. At most 500
         are shown."""
+
+    def is_list(self, url) -> bool | None:
+        """Whether the link names several tracks, from its address alone (no request): True keeps Import's search with
+        loading rows while items() answers, False opens the editor at once. None: not one of your links, or the
+        address does not tell."""
 
     def cover(self, url) -> bytes | None:
         """The item's picture (any image format), used when a track is saved without a cover of its own."""
@@ -82,4 +91,4 @@ Keep your plugin's licence and the rights to what it fetches in order: a plugin 
 The Internet Archive plugin, for example, offers only items with a Creative Commons licence or a public-domain mark.
 
 ---
-_This page is copied from [docs/guide/writing-a-plugin.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.11/docs/guide/writing-a-plugin.md) at each release._
+_This page is copied from [docs/guide/writing-a-plugin.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.12/docs/guide/writing-a-plugin.md) at each release._

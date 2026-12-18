@@ -35,4 +35,4 @@ Effects, links and search need a server: [Android App With a Server](Android-App
 library just for imports: [Android App With a Plugin-Only Server](Android-App-With-a-Plugin-Only-Server).
 
 ---
-_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.11/docs/guide/android.md) at each release._
+_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.12/docs/guide/android.md) at each release._
