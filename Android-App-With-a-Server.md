@@ -3,7 +3,7 @@
 The app shows your server's library and keeps copies for offline listening. The phone's own Music Folder stays beside
 it in the sidebar.
 
-1. Install the app ([Android App](Android-App)) and open Settings › Library › **Connect to a Server** (or the sign-in screen at the first start).
+1. Install the app ([Android App](Android-App)) and open Settings › Library › Server › **Connect** (or the sign-in screen at the first start).
 2. Enter the server's address. With sign-in on, sign in with your password, or **Use a Code**: on a signed-in device
    open Settings › Account › **Connect a Device** and type the code it shows (it lasts 5 minutes).
 3. Add the server's other addresses in Settings › Library › **Proxies** (home first, internet second); the app uses the first
@@ -33,4 +33,4 @@ from another device, turn the switch off.
 The server needs HTTPS to be reached from outside your home: [Reaching the Server From Outside](Reaching-the-Server-From-Outside).
 
 ---
-_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.13/docs/guide/android-with-server.md) at each release._
+_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.14/docs/guide/android-with-server.md) at each release._

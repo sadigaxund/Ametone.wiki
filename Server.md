@@ -147,7 +147,7 @@ Press the tab of the page you are on to go back to its top.
 ## Look
 
 Settings › Display holds how the app looks on this device: the background (or your own picture), the colour, the rain,
-and **Surfaces**, how the bars, menus, player and buttons look. **Solid** is plain. **Frosted** blurs what is behind,
+and **Surfaces**, how the bars, menus, cards, player and buttons look. **Solid** is plain. **Frosted** blurs what is behind,
 **Clear** is thick glass that bends it (on computers, in Chrome or the desktop app), and **Cover** is glass in the colour
 of the cover that plays. The glass is always dark enough to read; **Glass Darkness** makes it darker.
 
@@ -198,4 +198,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.13/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.14/docs/guide/server.md) at each release._
