@@ -68,10 +68,10 @@ home network.
 ## After Any of Them
 
 - Settings › Sharing › **Public Address**: the HTTPS address, so copied share links use it.
-- Settings › Library › Server Addresses (apps): add the HTTPS address beside the home one; the apps use whichever
+- Settings › Library › **Proxies** (apps): add the HTTPS address beside the home one; the apps use whichever
   answers.
 - Plugins install from the server's own machine, or by an admin when sign-in is on; never by a visitor through the
   proxy.
 
 ---
-_This page is copied from [docs/guide/https.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.12/docs/guide/https.md) at each release._
+_This page is copied from [docs/guide/https.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.13/docs/guide/https.md) at each release._

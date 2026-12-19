@@ -63,6 +63,12 @@ server leaves the folder and its files as they are. Imports, effects, playlists 
 
 Links and search come from plugins, added in Settings › Plugins: see [Plugins](Plugins).
 
+## Opening Audio Files
+
+In your file manager, open an audio file with Ametone (Open With). It plays at once, and nothing is added to your
+library. To keep it, press **Import** beside its title. The AppImage and the tarball are offered there only once they
+have an app menu entry.
+
 ## Its Files
 
 The app keeps its settings, cache and offline copies in `~/.config/ametone-desktop` (the Flatpak:
@@ -75,4 +81,4 @@ share a folder run one at a time: starting a second brings the first forward. `d
 The library itself is the folder you chose: back it up like a server's ([Backup and Restore](Backup-and-Restore)).
 
 ---
-_This page is copied from [docs/guide/desktop.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.12/docs/guide/desktop.md) at each release._
+_This page is copied from [docs/guide/desktop.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.13/docs/guide/desktop.md) at each release._

@@ -136,6 +136,21 @@ the library is left alone. One that fails is tried again by itself.
 While it works, **Importing 4 of 10** shows under the top bar. Press it for the list: the track coming in, those waiting,
 and those that could not be imported with the reason and **Try Again**. **Stop** drops what still waits.
 
+## Playing
+
+A tap on a track in a list starts it from its beginning, also the one that is playing. Pause and go on with the
+player's button, the logo or the Space key. **Shuffle** and **Repeat** go off by themselves when the player closes,
+when the list ends, and after an hour without playing.
+
+Press the tab of the page you are on to go back to its top.
+
+## Look
+
+Settings › Display holds how the app looks on this device: the background (or your own picture), the colour, the rain,
+and **Surfaces**, how the bars, menus, player and buttons look. **Solid** is plain. **Frosted** blurs what is behind,
+**Clear** is thick glass that bends it (on computers, in Chrome or the desktop app), and **Cover** is glass in the colour
+of the cover that plays. The glass is always dark enough to read; **Glass Darkness** makes it darker.
+
 ## Keyboard
 
 Outside text fields: **Space** plays or pauses (in Import, the preview of the open track), the **arrow keys** move
@@ -183,4 +198,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.12/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.13/docs/guide/server.md) at each release._
