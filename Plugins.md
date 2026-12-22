@@ -52,4 +52,4 @@ installs it, then restarts once more by itself to use it.
 To write your own: [Writing a Plugin](Writing-a-Plugin).
 
 ---
-_This page is copied from [docs/guide/plugins.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.18/docs/guide/plugins.md) at each release._
+_This page is copied from [docs/guide/plugins.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.19/docs/guide/plugins.md) at each release._
