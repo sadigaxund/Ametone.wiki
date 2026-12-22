@@ -58,7 +58,7 @@ floods before they reach your server.
 ## Share Links
 
 A Shared list opens at `<Public Address>/share/<name>/`; guests only ever load paths under `/share/`. Set
-Settings › Sharing › **Public Address** to the tunnel's address, so copied links use it.
+Settings › Library › **Public Address** to the tunnel's address, so copied links use it.
 
 A shared list is a copy of what you shared, so changing the playlist later does not change it. Turn on **Keep Up to
 Date** when you share a playlist, Favorites or a group from Browse, and people with the link always see it as it is now.
@@ -72,4 +72,4 @@ had the address of keeps playing from the cache). To end that too, purge the cac
 (Caching › Configuration › Custom Purge, prefix `your.domain/share/<name>/`).
 
 ---
-_This page is copied from [docs/guide/cloudflare.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.19/docs/guide/cloudflare.md) at each release._
+_This page is copied from [docs/guide/cloudflare.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.20/docs/guide/cloudflare.md) at each release._

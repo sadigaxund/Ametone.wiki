@@ -12,4 +12,4 @@ The library, playlists, stats and Trash stay on the phone. When the server later
 moves over to it by itself ([Android App With a Server](Android-App-With-a-Server)).
 
 ---
-_This page is copied from [docs/guide/android-with-plugin-only-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.19/docs/guide/android-with-plugin-only-server.md) at each release._
+_This page is copied from [docs/guide/android-with-plugin-only-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.20/docs/guide/android-with-plugin-only-server.md) at each release._
