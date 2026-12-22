@@ -22,7 +22,7 @@ What you can do is what your account may do on that server. Extra headers can al
 [Set Up From Files](Set-Up-From-Files).
 
 **Offline:** Settings › Storage & Offline chooses what this computer keeps. While the server is away the app says so,
-plays what it keeps, and sends Favorites, plays and tag edits when the server answers again. Every player button works on this computer alone
+plays what it keeps, and sends your changes (Favorites, plays, tag edits, playlists, pins, Looks, Shared lists, the Trash) when the server answers again. Every player button works on this computer alone
 meanwhile, and Play goes on from the position on screen. If two devices played meanwhile, the one where you pressed
 Play last goes on when the server is back.
 
@@ -32,4 +32,4 @@ other devices. Playlists and Favorites stay shared, and its listening still coun
 from another device, turn the switch off.
 
 ---
-_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.17/docs/guide/desktop-with-server.md) at each release._
+_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.18/docs/guide/desktop-with-server.md) at each release._
