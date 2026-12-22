@@ -27,10 +27,34 @@ the one where you pressed Play last goes on when the server is back.
 
 **Several people on one account:** turn on Settings › Playback › **Play Separately** on a device that should have its
 own player, for example a TV at home or a car. It then plays its own music, and neither stops nor is stopped by your
-other devices. Playlists and Favorites stay shared, and its listening still counts in your stats. To move music to it
-from another device, turn the switch off.
+other devices. Playlists and Favorites stay shared, and its listening still counts in your stats. To send music to it,
+pick it in another device's Play On list: it plays there on its own, and that device is paused where it was.
+
+## On a TV
+
+The app runs on Android TV and Fire TV, best with a server, since a TV may have no folder picker.
+
+1. Install the app's file on the TV and open it. Enter the server's address and use **Use a Code** (step 2 above): it is
+   the least typing.
+2. Move with the remote. What is selected has a white outline.
+
+| Key | Does |
+|---|---|
+| Arrows | Move the selection. From a track, Right goes to its heart and ⋮ |
+| OK | Plays or presses. Hold it on a track for its menu |
+| ☰ Menu | Opens the full player. Again: closes it and selects the bar at the bottom (Right goes to ×) |
+| Back | Closes a menu or the full player, the music plays on. Then goes back a page |
+
+**Search:** press OK on the search field to type, then Search on the TV's keyboard, or Back and Down, for the first
+result. **Seek bar:** press OK on it, move with Left and Right, press OK again.
+
+A small stick has little memory, so the background and rain start off there. Settings › Display turns them on. If
+Ametone closes right after it opens, open it again: that one time it starts without them.
+
+Your phone or a browser signed in to the same account also works as the remote: play there and pick the TV in the
+player's Play On list. With Play Separately on, the TV then plays on its own and your phone is paused.
 
 The server needs HTTPS to be reached from outside your home: [Reaching the Server From Outside](Reaching-the-Server-From-Outside).
 
 ---
-_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.20/docs/guide/android-with-server.md) at each release._
+_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.21/docs/guide/android-with-server.md) at each release._

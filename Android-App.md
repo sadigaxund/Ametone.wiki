@@ -9,6 +9,8 @@ On its own, the Android app is a player and tag editor for one Music Folder on t
 
 2. Open Library and **Choose Music Folder**. The app reads the folder's files and their tags; a new folder asks once
    whether to **Add**, **Review** or **Review Later** (Unresolved).
+   On a device without a folder picker, such as a Fire TV, this button is greyed: connect to a server instead
+   ([On a TV](Android-App-With-a-Server#on-a-tv)).
 3. Play, edit tags (written into the files), make playlists and Favorites. A file without a title is called by
    its file name.
 
@@ -35,4 +37,4 @@ Effects, links and search need a server: [Android App With a Server](Android-App
 library just for imports: [Android App With a Plugin-Only Server](Android-App-With-a-Plugin-Only-Server).
 
 ---
-_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.20/docs/guide/android.md) at each release._
+_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.21/docs/guide/android.md) at each release._

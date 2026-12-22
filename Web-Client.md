@@ -15,5 +15,7 @@ The server must be on HTTPS (a page on HTTPS cannot reach a plain http address):
 [Reaching the Server From Outside](Reaching-the-Server-From-Outside). Cloudflare Access in front of the server stops the client (it cannot
 pass Access's login page), so let Ametone through it as described there.
 
+Keys, and moving with the arrows after Tab: [Keyboard](Server#keyboard).
+
 ---
-_This page is copied from [docs/guide/web-client.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.20/docs/guide/web-client.md) at each release._
+_This page is copied from [docs/guide/web-client.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.21/docs/guide/web-client.md) at each release._
