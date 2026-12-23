@@ -26,10 +26,10 @@ plays what it keeps, and sends your changes (Favorites, plays, tag edits, playli
 meanwhile, and Play goes on from the position on screen. If two devices played meanwhile, the one where you pressed
 Play last goes on when the server is back.
 
-**Several people on one account:** turn on Settings › Playback › **Play Separately** on a device that should have its
+**Several people on one account:** turn on Settings › Playback › **Standalone** on a device that should have its
 own player, for example a TV at home or a car. It then plays its own music, and neither stops nor is stopped by your
-other devices. Playlists and Favorites stay shared, and its listening still counts in your stats. To send music to it,
-pick it in another device's Play On list: it plays there on its own, and that device is paused where it was.
+other devices. Playlists and Favorites stay shared, and its listening still counts in your stats. To control it
+from another device, see [One Device as the Remote](Server#one-device-as-the-remote).
 
 ---
-_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.21/docs/guide/desktop-with-server.md) at each release._
+_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.22/docs/guide/desktop-with-server.md) at each release._
