@@ -33,4 +33,4 @@ goes to the person who made it, and only admins change plugins and users. For ac
 Use it from a browser at its address, or from the Android app: [Android App With a Plugin-Only Server](Android-App-With-a-Plugin-Only-Server).
 
 ---
-_This page is copied from [docs/guide/plugin-only-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.22/docs/guide/plugin-only-server.md) at each release._
+_This page is copied from [docs/guide/plugin-only-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.23/docs/guide/plugin-only-server.md) at each release._

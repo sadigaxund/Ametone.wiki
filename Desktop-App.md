@@ -86,4 +86,4 @@ The library itself is the folder you chose: back it up like a server's ([Backup 
 Keys, and moving with the arrows after Tab: [Keyboard](Server#keyboard).
 
 ---
-_This page is copied from [docs/guide/desktop.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.22/docs/guide/desktop.md) at each release._
+_This page is copied from [docs/guide/desktop.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.23/docs/guide/desktop.md) at each release._
