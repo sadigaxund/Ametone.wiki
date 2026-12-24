@@ -17,7 +17,7 @@ on the phone: it joins the list of addresses.
 **Import** runs on the server, with effects and source plugins. Tracks in the phone's Music Folder can be uploaded to
 the server from their menu (**Upload and Add to…**, **Upload and Share**).
 
-**Offline:** Settings › Storage & Offline chooses what the phone keeps (Favorites, playlists, the most played).
+**Offline:** Settings › Storage & Offline chooses what the phone keeps (Favorites, playlists, the most played). A blue arrow marks a track that is on the phone, an orange one a track that waits for space, Wi-Fi or the server. When the budget is full, the end of the bar turns orange and Waiting says how much is missing.
 A track kept with its playlist, album, artist or Favorites says so in
 its menu ("Kept with …"); to let it go, stop keeping that list or take the track out of it. While
 the server is away the app plays what it keeps and sends your changes (Favorites, plays, edited details, playlists, pins, Looks, Shared lists, the Trash) by itself later, also when you close the app in between. When the same detail of a track was changed in two places, the last edit wins. The app does not wait for the server when it opens: it shows
@@ -59,4 +59,4 @@ Your phone or a browser signed in to the same account also works as the remote: 
 The server needs HTTPS to be reached from outside your home: [Reaching the Server From Outside](Reaching-the-Server-From-Outside).
 
 ---
-_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.23/docs/guide/android-with-server.md) at each release._
+_This page is copied from [docs/guide/android-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.24/docs/guide/android-with-server.md) at each release._

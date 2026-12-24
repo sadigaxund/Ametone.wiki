@@ -155,7 +155,11 @@ signed in to the same account.
 
 Press **Disconnect**, or the × beside the name, to stop: that device plays on, and yours has its own song back, paused.
 Closing the player closes it on both. The connection also ends when the player closes on the device, after an hour
-without music, and when it is turned off.
+without music, and when the device is off or out of reach for about 20 seconds. Then it comes back with the device by
+itself, unless you played something else meanwhile.
+
+An Android device in the background can be picked while it plays and up to 30 minutes after a pause. Later it is not in
+the list: open the app on it first.
 
 Tracks that are only on your phone are greyed meanwhile, because the other device cannot reach them.
 
@@ -168,7 +172,7 @@ blur and animations. Your choices are greyed and come back when you turn it off.
 Settings › Display holds how the app looks on this device: the background (or your own picture), the colour, the rain,
 and **Surfaces**, how the bars, menus, cards, player and buttons look. **Solid** is plain. **Frosted**, the default, blurs what is behind,
 **Clear** is thick glass that bends it (on computers, in Chrome or the desktop app), and **Tinted** is glass in the
-**Colour** chosen above it, its buttons and the search field too. The glass is always dark enough to read; **Glass Darkness** makes it darker.
+**Colour** chosen above it, its buttons and the search field too, and the page behind takes a little of it. The glass is always dark enough to read; **Glass Darkness** makes it darker.
 
 ## Keyboard
 
@@ -221,4 +225,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.23/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.24/docs/guide/server.md) at each release._
