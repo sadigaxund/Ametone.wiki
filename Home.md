@@ -24,6 +24,7 @@ wiki at each release.
 - [Set Up From Files](Set-Up-From-Files): the admin account and extra headers from files, no setup card.
 - [Configuration](Configuration): every setting and environment variable.
 - [Backup and Restore](Backup-and-Restore): what to keep, and how to bring it back.
+- [Study](Study): the timer with rounds, breaks and radio.
 - [Plugins](Plugins): links and search from source plugins, and [Writing a Plugin](Writing-a-Plugin).
 
 ## Words Used Here
@@ -35,4 +36,4 @@ wiki at each release.
 - **This Device**: copies a browser or app keeps for offline listening.
 
 ---
-_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.26/docs/guide/README.md) at each release._
+_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.27/docs/guide/README.md) at each release._

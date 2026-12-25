@@ -17,13 +17,18 @@ On its own, the Android app is a player and tag editor for one Music Folder on t
 **Import** (the Import tab): search the music already on the phone (**This Phone**, the first of the Search card's
 sources; **Music**, or **All Audio** for recordings and other sounds too; other apps' own folders, such as WhatsApp's,
 are never searched) or **Choose Files**. A file opens in the editor at once and is copied into the Music Folder with the
-details you give it; several at once ask whether to **Add**, **Review** or **Review Later**. **Delete After Import** removes the
+details you give it; several at once ask whether to **Add**, **Review** or **Review Later**. **Delete After Import** (under **Advanced** while a song is open) removes the
 original once its copy is in. Import's player pauses when you leave the app.
 
 **Unresolved** holds tracks you set aside: with **Review Later** at an import, or with **Move to Unresolved** in a
 track's menu. They play from there, but are not in the rest of the library. **Review** opens one in the editor,
 **Resolve** puts it into the library as it is, and **Resolve All** does that with all of them. Until then
 it has no Favorite, Share or Add To.
+
+**Links:** with a server that has a source plugin, paste a link into the Search field, whichever source is picked, or
+share it to Ametone from another app's share menu. It opens in Import. With a song still open there, Ametone asks before
+it replaces it. Android may also suggest **Import to Ametone** in the share menu; it chooses these by
+what you use. The same entry in the app icon's long-press menu opens Import.
 
 **Other audio files:** tap one in a file manager or a chat and choose Ametone. It plays at once and is not added to
 anything. The Import button beside the title opens it in Import.
@@ -37,4 +42,4 @@ Effects, links and search need a server: [Android App With a Server](Android-App
 library just for imports: [Android App With a Plugin-Only Server](Android-App-With-a-Plugin-Only-Server).
 
 ---
-_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.26/docs/guide/android.md) at each release._
+_This page is copied from [docs/guide/android.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.27/docs/guide/android.md) at each release._

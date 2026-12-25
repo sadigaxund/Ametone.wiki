@@ -18,4 +18,4 @@ pass Access's login page), so let Ametone through it as described there.
 Keys, and moving with the arrows after Tab: [Keyboard](Server#keyboard).
 
 ---
-_This page is copied from [docs/guide/web-client.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.26/docs/guide/web-client.md) at each release._
+_This page is copied from [docs/guide/web-client.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.27/docs/guide/web-client.md) at each release._

@@ -144,6 +144,9 @@ when the list ends, and after an hour without playing.
 
 Press the tab of the page you are on to go back to its top.
 
+Fall asleep to music? Settings › Playback › **Stop When Idle For** fades the music out and turns the page black after 1 to 4
+hours without a touch. The first touch only wakes the page.
+
 ## One Device as the Remote
 
 A phone or a browser can control a device that has Settings › Playback › **Standalone** on, for example a TV. Both are
@@ -225,4 +228,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.26/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.27/docs/guide/server.md) at each release._

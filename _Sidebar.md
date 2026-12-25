@@ -14,5 +14,6 @@
 - [Set Up From Files](Set-Up-From-Files)
 - [Configuration](Configuration)
 - [Backup and Restore](Backup-and-Restore)
+- [Study](Study)
 - [Plugins](Plugins)
 - [Writing a Plugin](Writing-a-Plugin)

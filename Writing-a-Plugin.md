@@ -33,7 +33,7 @@ class Source:
     def item_id(self, url):
         """None: not one of our links. ValueError: ours, but broken. Else the item's id: [A-Za-z0-9_-]{1,64}, stable
         and unique among all sources (it names cache files and is part of a track's identity), so prefix it
-        ("ex-1234")."""
+        ("ex-1234"). From the address alone, no request: Import also asks it which source a link belongs to."""
 
     def info(self, url) -> dict:
         """title, author, duration (seconds), thumbnail (URL), upload_date (YYYYMMDD), view_count, artist_ref.
@@ -91,4 +91,4 @@ Keep your plugin's licence and the rights to what it fetches in order: a plugin 
 The Internet Archive plugin, for example, offers only items with a Creative Commons licence or a public-domain mark.
 
 ---
-_This page is copied from [docs/guide/writing-a-plugin.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.26/docs/guide/writing-a-plugin.md) at each release._
+_This page is copied from [docs/guide/writing-a-plugin.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.27/docs/guide/writing-a-plugin.md) at each release._
