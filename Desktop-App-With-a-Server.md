@@ -34,4 +34,4 @@ other devices. Playlists and Favorites stay shared, and its listening still coun
 from another device, see [One Device as the Remote](Server#one-device-as-the-remote).
 
 ---
-_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.24/docs/guide/desktop-with-server.md) at each release._
+_This page is copied from [docs/guide/desktop-with-server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.25/docs/guide/desktop-with-server.md) at each release._

@@ -35,4 +35,4 @@ wiki at each release.
 - **This Device**: copies a browser or app keeps for offline listening.
 
 ---
-_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.24/docs/guide/README.md) at each release._
+_This page is copied from [docs/guide/README.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.25/docs/guide/README.md) at each release._

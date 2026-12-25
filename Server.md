@@ -172,7 +172,7 @@ blur and animations. Your choices are greyed and come back when you turn it off.
 Settings › Display holds how the app looks on this device: the background (or your own picture), the colour, the rain,
 and **Surfaces**, how the bars, menus, cards, player and buttons look. **Solid** is plain. **Frosted**, the default, blurs what is behind,
 **Clear** is thick glass that bends it (on computers, in Chrome or the desktop app), and **Tinted** is glass in the
-**Colour** chosen above it, its buttons and the search field too, and the page behind takes a little of it. The glass is always dark enough to read; **Glass Darkness** makes it darker.
+**Colour** chosen above it, its buttons, the search field and the row under the pointer too, and the page behind takes a little of it. Rain and Ripples are off until you turn them on. The glass is always dark enough to read; **Glass Darkness** makes it darker.
 
 ## Keyboard
 
@@ -225,4 +225,4 @@ Browsers then get offline copies, lock-screen controls and the home-screen insta
 - [Backup and Restore](Backup-and-Restore): back up the music folder, `.ametone/` included.
 
 ---
-_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.24/docs/guide/server.md) at each release._
+_This page is copied from [docs/guide/server.md](https://github.com/sadigaxund/Ametone/blob/v2026.12.25/docs/guide/server.md) at each release._
